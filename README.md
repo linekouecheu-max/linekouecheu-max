@@ -1,7 +1,6 @@
 # Hi, I'm Line 👋
 
-Product manager in the San Francisco Bay Area, working at Staff scope on **payments, billing,
-checkout and growth**. Twelve years across B2B and B2C software: Accenture (SaaS strategy),
+Product manager in the San Francisco Bay Area, working at Staff scope on ** growth, checkout, payments and billing **. Twelve years across B2B and B2C software: Accenture (SaaS strategy),
 VMware (commerce and billing), Chegg (growth, pricing and packaging) and GoFundMe Pro
 (donor checkout, recurring giving and payment recovery). Michigan Ross MBA; MS and BS in
 Engineering.
